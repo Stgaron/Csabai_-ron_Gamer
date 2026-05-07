@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+    font-family: arial, Verdana, sans-serif;
+    font-size: 10pt;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url(kepek/black.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: beige;
+}
+img{
+    max-width: 100%;
+}
+main{
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    background-color: rgb(243, 238, 238);
+}
+header{
+    background-size: cover;
+    height: 300px;
+}
